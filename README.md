@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://github.com/robotshell/FileAnalyzer"><img src="https://iili.io/qqetmv4.jpg" alt="konfusio" style="width:100%"></a>
+  <a href="https://github.com/robotshell/FileAnalyzer"><img src="fileanalyzer.png" alt="fileanalyzer" style="width:100%"></a>
 </h1>
 
 # FileAnalyzer
